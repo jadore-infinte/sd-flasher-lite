@@ -1,6 +1,6 @@
 # sd-flasher-lite
 
-this is just a small script i was working on to automate flashing .img files to sd cards for my python course. 
+this is just a small script i was working on to automate flashing .img files to sd cards 
 
 ### ⚠️ dont use this ⚠️
 the script is currently broken and dangerous. there is a major bug in how it finds the sd card. if you have anything else plugged into usb (like a phone or a backup drive), the script might pick that instead.
